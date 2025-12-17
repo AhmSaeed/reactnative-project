@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "reactnative-project",
-    "slug": "reactnative-project",
+    "slug": "egyptjsthreads",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -33,10 +33,24 @@
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
         }
-      ]
+      ],
+      "expo-background-task"
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f3737dec-c26c-4fdf-8695-38ab75e7a2d2"
+      }
+    },
+    "owner": "ahmedsaeed",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/f3737dec-c26c-4fdf-8695-38ab75e7a2d2"
     }
   }
 }
